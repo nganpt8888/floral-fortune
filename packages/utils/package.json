@@ -1,0 +1,18 @@
+{
+  "name": "@floral-fortune/utils",
+  "version": "1.0.0",
+  "description": "Shared utilities for Floral Fortune",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch",
+    "clean": "rm -rf dist"
+  },
+  "dependencies": {
+    "@floral-fortune/types": "*"
+  },
+  "devDependencies": {
+    "typescript": "^5.3.3"
+  }
+}
